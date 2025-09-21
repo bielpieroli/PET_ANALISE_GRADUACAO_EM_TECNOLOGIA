@@ -1,5 +1,6 @@
 #!/bin/bash
 
+
 # Configuração do ambiente
 echo -e "\n========================================"
 echo "💻 Configurando o ambiente virtual"
@@ -43,12 +44,12 @@ done
 # Execução do scraper
 echo -e "🏃 Vamos começar a rodar o scraper...\n"
 if [ -z "$nroUnidades" ]; then
-    if ! python3 main.py; then
+    if ! python3 SCRAPING/main.py; then
         echo -e "❌ Erro ao executar o scraper.\n"
         exit 1
     fi
 else
-    if ! python3 main.py "$nroUnidades"; then
+    if ! python3 SCRAPING/main.py "$nroUnidades"; then
         echo -e "❌ Erro ao executar o scraper.\n"
         exit 1
     fi

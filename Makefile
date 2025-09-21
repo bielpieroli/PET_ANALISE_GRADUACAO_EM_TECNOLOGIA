@@ -8,5 +8,5 @@ runLinux:
 	@./setup.sh
 	@./run.sh
 
-zip:
-	zip projeto.zip *.py SCRAPER/*.py *.bat *.sh requirements.txt Makefile README.md
+analise:
+	python3 ANALYSER/analyzer.py
